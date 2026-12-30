@@ -16,7 +16,7 @@
         "cors": "^2.8.5",
         "csv-parser": "^3.2.0",
         "express": "^4.19.2",
-        "mongoose": "^8.3.1",
+        "mongoose": "^8.24.15",
         "natural": "^8.1.0",
         "tough-cookie": "^6.0.0"
     },
